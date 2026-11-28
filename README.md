@@ -1,16 +1,45 @@
-## Hi there 👋
+# Привіт, я Марк 👋
 
-<!--
-**markbabula2-sudo/markbabula2-sudo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Fullstack-розробник. Роблю сайти, Telegram-боти й бекенд, які приносять бізнесу клієнтів.
 
-Here are some ideas to get you started:
+Допомагаю малому бізнесу вийти в онлайн: від ідеї до робочого продукту, який запущений і приймає заявки. Без зайвої бюрократії й складних слів.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 💼 Що я роблю
+
+- 🌐 **Сайти й лендінги:** швидкі, адаптивні, з формами заявок
+- 🤖 **Telegram-боти:** запис клієнтів, замовлення, нагадування, розсилки
+- ⚙️ **Бекенд і API:** бази даних, авторизація, інтеграції
+- 📊 **CRM та адмінки:** клієнти й замовлення в одному місці
+- 💳 **Оплата та інтеграції:** платіжки, пошта, Google-таблиці, месенджери
+
+## ✅ Як я працюю
+
+1. **Обговорюємо задачу.** Ти розповідаєш, що потрібно, я уточнюю деталі й називаю терміни та ціну.
+2. **Погоджуємо план.** Ти знаєш, що отримаєш і коли.
+3. **Роблю й показую прогрес.** Здаю частинами, щоб ти міг одразу бачити результат і давати правки.
+4. **Запускаю.** Деплой, налаштування, інструкція, підтримка після здачі.
+
+## 🛠 Стек
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+Та дещо інше 
+
+## 📂 Мої роботи
+
+Найкращі проєкти закріплені нижче на сторінці профілю: кожен із живим посиланням і описом, щоб ти міг одразу побачити результат.
+
+## 📩 Давай обговоримо твою задачу
+
+Є ідея, сайт чи бот потрібен вже зараз? Напиши мені, і я відповім з варіантами, термінами та ціною.
+
+- **Telegram:** [@Semga125](https://t.me/Semga125) (швидше за все відповім тут)
+- **Email:** markbabula2@gmail.com
+
+Опиши задачу двома-трьома реченнями, і цього вже достатньо для старту. 🚀
