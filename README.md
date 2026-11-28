@@ -39,9 +39,6 @@
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
-## 📂 Мої роботи
-
-Найкращі проєкти закріплені нижче на сторінці профілю: кожен із живим посиланням і описом, щоб ти міг одразу побачити результат.
 
 ## 📩 Давай обговоримо твою задачу
 
@@ -51,3 +48,8 @@
 - **Email:** markbabula2@gmail.com
 
 Опиши задачу двома-трьома реченнями, і цього вже достатньо для старту. 🚀
+
+
+## 📂 Мої роботи
+
+Найкращі проєкти закріплені нижче на сторінці профілю: кожен із живим посиланням і описом, щоб ти міг одразу побачити результат.
